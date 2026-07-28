@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body{
+            background-color:#FFFF00;
+            font-family:Times New Roman;
+        }
+
+        h1{
+            font-size:50px;
+        }
+
+        table{
+            font-size:28px;
+        }
+
+        input, select, textarea{
+            font-size:20px;
+        }
+
+        button{
+            font-size:22px;
+            margin:5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<center>
+
+<h1>Registration Page</h1>
+
+<form action="Registration" method="GET">
+
+<table>
+
+<tr>
+<td>First Name</td>
+<td><input type="text" name="Fname"></td>
+</tr>
+
+<tr>
+<td>Last Name</td>
+<td><input type="text" name="Lname"></td>
+</tr>
+
+<tr>
+<td>Date Of Birth</td>
+<td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td><input type="email" name="email"></td>
+</tr>
+
+<tr>
+<td>Gender</td>
+<td>
+<input type="radio" name="Gender" value="Male">Male
+<input type="radio" name="Gender" value="Female">Female
+</td>
+</tr>
+
+<tr>
+<td>Phone No</td>
+<td><input type="number" name="phno"></td>
+</tr>
+
+<tr>
+<td>Address</td>
+<td>
+<textarea name="addr" rows="3" cols="25"></textarea>
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<input type="checkbox"> Accept terms and conditions
+</td>
+</tr>
+
+<tr>
+<td>Branch</td>
+<td>
+<select name="ops">
+<option value="05">CSE</option>
+<option value="66">CSM</option>
+<option value="02">EEE</option>
+<option value="04">ECE</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</center>
+
+</body>
+</html>
